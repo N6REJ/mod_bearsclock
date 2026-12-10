@@ -3,12 +3,12 @@
   "owner": "N6REJ",
   "repo": "mod_bearsclock",
   "visibility": "public",
-  "generatedAt": "2026-12-09T20:07:36.808Z",
+  "generatedAt": "2026-12-10T22:05:44.648Z",
   "stats": {
     "total": 180,
     "day": 0,
     "week": 18,
-    "month": 27
+    "month": 26
   },
   "partial": {
     "day": false,
@@ -17,9 +17,9 @@
   },
   "snapshots": {
     "windowDays": 180,
-    "count": 60,
+    "count": 61,
     "firstDate": "2026-10-10",
-    "lastDate": "2026-12-09",
+    "lastDate": "2026-12-10",
     "series": {
       "2026-10-10": 86,
       "2026-10-11": 87,
@@ -80,7 +80,8 @@
       "2026-12-06": 162,
       "2026-12-07": 162,
       "2026-12-08": 180,
-      "2026-12-09": 180
+      "2026-12-09": 180,
+      "2026-12-10": 180
     }
   },
   "profile": {
